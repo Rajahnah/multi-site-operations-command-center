@@ -235,8 +235,6 @@ Both store-level charts exclude Unknown Store (S999) and blank store classificat
 
 ![Multi-Site Operations Command Center — Executive Performance Dashboard](screenshots/Multi_Site_Operations_Dashboard.png)
 
-The dashboard design is complete. Final screenshot publication is pending.
-
 ## 10. Business Findings and Strategic Analysis
 
 ### Finding 1: Sales Performance Benchmark — Kochi Market
