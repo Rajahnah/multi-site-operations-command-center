@@ -233,8 +233,7 @@ Both store-level charts exclude Unknown Store (S999) and blank store classificat
 
 ### Dashboard Preview
 
-<!-- Upload screenshots/Multi_Site_Operations_Dashboard.png, then uncomment the image line below. -->
-<!-- ![Multi-Site Operations Command Center dashboard](screenshots/Multi_Site_Operations_Dashboard.png) -->
+![Multi-Site Operations Command Center — Executive Performance Dashboard](screenshots/Multi_Site_Operations_Dashboard.png)
 
 The dashboard design is complete. Final screenshot publication is pending.
 
