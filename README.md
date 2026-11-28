@@ -227,9 +227,16 @@ The dashboard consolidates financial and operational performance into a centrali
 - Gross Profit Margin by Store
 - Net Sales by Product Category
 
-Interactive visual selections enable location-specific performance analysis and cross-filtering across financial KPIs.
+The report is designed to support interactive visual selections, location-specific performance analysis and cross-filtering across financial KPIs.
 
-*Final dashboard screenshot will be added following presentation refinements.*
+Both store-level charts exclude Unknown Store (S999) and blank store classifications through visual-level filters. Overall financial KPIs retain the associated transactions.
+
+### Dashboard Preview
+
+<!-- Upload screenshots/Multi_Site_Operations_Dashboard.png, then uncomment the image line below. -->
+<!-- ![Multi-Site Operations Command Center dashboard](screenshots/Multi_Site_Operations_Dashboard.png) -->
+
+The dashboard design is complete. Final screenshot publication is pending.
 
 ## 10. Business Findings and Strategic Analysis
 
@@ -263,7 +270,7 @@ Lucknow Central achieved the highest gross profit margin among registered locati
 
 Its gross profit margin exceeded the overall benchmark by 2.47 percentage points.
 
-An illustrative sensitivity analysis indicates approximately 10.81M in incremental gross profit if the overall operation achieved a comparable margin at unchanged net sales.
+An illustrative sensitivity analysis indicates approximately 10.8M in incremental gross profit if the overall operation achieved a comparable margin at unchanged net sales.
 
 **Recommendation:** Investigate product mix, merchandise costs, and pricing practices to identify potentially scalable profitability improvements.
 
@@ -304,7 +311,7 @@ Clothing emerged as the highest-selling product category.
 
 Despite its strong sales contribution, Clothing's gross profit margin fell 1.47 percentage points below the overall benchmark.
 
-Achieving the overall gross margin at unchanged net sales represents approximately 962K in potential incremental gross profit.
+Achieving the overall gross margin at unchanged net sales represents approximately 959K in potential incremental gross profit.
 
 **Recommendation:** Review merchandise costs, pricing, promotions, and product assortment to identify margin improvement opportunities.
 
@@ -348,14 +355,14 @@ Reducing the return rate to a hypothetical target of 9% at unchanged order volum
 
 | Improvement Area | Illustrative Incremental Gross Profit |
 |---|---:|
-| Overall margin improvement to 52.02% | 10.81M |
+| Overall margin improvement to 52.02% | 10.8M |
 | Books category margin improvement | 3.37M |
-| Clothing category margin improvement | 962K |
+| Clothing category margin improvement | 959K |
 | Bengaluru Central margin improvement | 689K |
 
 ### Sensitivity Analysis Methodology
 
-Incremental gross profit is estimated by applying a hypothetical target margin to existing net sales and comparing the result with current gross profit.
+Incremental gross profit is estimated by applying a hypothetical target margin to existing net sales and comparing the result with current gross profit. Estimates use available financial values and rounded target margins. All amounts are in unspecified source currency.
 
 These scenarios:
 
@@ -425,6 +432,8 @@ Table.InsertRows(
 - Preserved the original source CSV.
 - Confirmed that all seven displayed executive KPIs remained unchanged.
 - Distinguished unattributed activity from registered operating locations.
+- Applied visual-level filters to both store charts to exclude Unknown Store and blank classifications from registered-location comparisons.
+- Reconfirmed all seven executive KPI values after final dashboard formatting and filtering.
 
 Unknown Store represents a data quality classification, not a verified physical location.
 
@@ -450,12 +459,14 @@ Unknown Store represents a data quality classification, not a verified physical 
 - Return records do not contain refund amounts, returned quantities, or product-level return attribution.
 - Order return rate measures orders with recorded returns rather than units returned.
 - Invalid return dates were retained as null values.
-- S999 is an unknown dimension member rather than a verified location.
+- S999 is an unknown dimension member rather than a verified location; its transactions remain in aggregate KPIs but are excluded from registered-store ranking charts.
 - Performance comparisons are descriptive and do not establish causation.
 - Sensitivity analyses are hypothetical and should not be interpreted as forecasts.
 - Displayed financial values and derived estimates may reflect rounding.
 
 ## 15. Planned Repository Structure
+
+The structure below is the intended publication layout. Source-data licensing and redistribution permissions should be verified before publishing the PBIX or source data. Files listed below may not yet be present.
 
 ```text
 multi-site-operations-command-center/
